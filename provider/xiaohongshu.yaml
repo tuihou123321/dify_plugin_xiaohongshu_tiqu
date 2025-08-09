@@ -1,0 +1,13 @@
+identity:
+  author: ZuoBoss
+  name: xiaohongshu
+  label:
+    zh_Hans: 小红书
+    en_US: Xiaohongshu
+  description:
+    zh_Hans: 通过 TikHub V8 接口按 note_id 查询小红书笔记详情
+    en_US: Query Xiaohongshu note detail via TikHub V8 by note_id
+  icon: icon.svg
+
+tools:
+  - tools/xhs_note_detail.yaml

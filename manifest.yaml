@@ -1,0 +1,35 @@
+version: 0.0.1
+type: plugin
+author: zuolaoban
+name: xiaohongshu_tiqu
+label:
+  en_US: xiaohongshu_tiqu
+  ja_JP: xiaohongshu_tiqu
+  zh_Hans: xiaohongshu_tiqu
+  pt_BR: xiaohongshu_tiqu
+description:
+  en_US: 一键提取小红书详情页
+  ja_JP: 一键提取小红书详情页
+  zh_Hans: 一键提取小红书详情页
+  pt_BR: 一键提取小红书详情页
+icon: icon.svg
+icon_dark: icon-dark.svg
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  endpoints:
+    - group/xiaohongshu_tiqu.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: null
+created_at: 2025-08-09T00:47:20.382049+08:00
+privacy: PRIVACY.md
+verified: false

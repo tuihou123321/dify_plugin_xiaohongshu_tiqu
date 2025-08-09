@@ -1,0 +1,25 @@
+identity:
+  name: xhs_note_detail
+  author: ZuoBoss
+  label:
+    zh_Hans: 小红书笔记详情查询
+    en_US: Xiaohongshu Note Detail
+description:
+  human:
+    zh_Hans: 通过 TikHub V8 根据 note_id 查询小红书笔记详情
+    en_US: Query Xiaohongshu note detail via TikHub V8 by note_id
+  llm: Return JSON note detail for a given note_id.
+parameters:
+  - name: note_id
+    type: string
+    required: true
+    label:
+      zh_Hans: 笔记ID
+    human_description:
+      zh_Hans: 小红书笔记的 ID
+    placeholder:
+      zh_Hans: 例如 6875df9700000000120235cf
+    form: llm
+extra:
+  python:
+    source: tools/xhs_note_detail.py
